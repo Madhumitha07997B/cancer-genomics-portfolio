@@ -23,3 +23,10 @@ In this project, I analyzed clinical and mutation data from **1,084 breast invas
 ### Files
 * **Code Notebook:** [Day1_First_Cancer_Analysis.ipynb](Day1_First_Cancer_Analysis.ipynb)
 * **Dataset:** TCGA Breast Invasive Carcinoma (PanCancer Atlas) from cBioPortal
+* **Survival Analysis:** Kaplan–Meier analysis across 1,066 patients with complete follow-up (`lifelines`) showed no statistically significant difference in overall survival when stratifying by `TP53` mutation status alone (log-rank $p = 0.7876$), reflecting heavy right-censoring (916 living vs. 150 deceased) and subtype confounding across early-relapsing Basal-like tumors versus late-relapsing Luminal tumors.
+
+#### Overall Survival by TP53 Mutation Status
+![TP53 Kaplan-Meier Survival](tp53_survival_km.png)
+
+#### Overall Survival Across Molecular Subtypes
+![Subtype Kaplan-Meier Survival](subtype_survival_km.png)
